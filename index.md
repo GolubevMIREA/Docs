@@ -46,9 +46,8 @@ participant БД
 БД-->>Бэкенд: Возврат информации
 Бэкенд-->>Фронтенд: Результат проверки
 Фронтенд-->>Пользователь: Ответ на вход
-```
 
-[7](https://www.markdownlang.com/advanced/diagrams.html)
+```[7](https://www.markdownlang.com/advanced/diagrams.html)
 
 ## Диаграмма Ганта (Gantt Chart)
 
